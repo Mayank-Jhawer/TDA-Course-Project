@@ -62,7 +62,6 @@ python main.py
 
 ### Example Execution
 🤖 Task Planning System
-===================
 
 Available Tasks:
 1. Create a marketing plan for a new eco-friendly product
@@ -123,9 +122,7 @@ Revised Plan Approval Requested:
 
 Approve? (y/n/modify): y
 
-========================================
 Planning Summary
-========================================
 ✅ Success!
 
 Final Plan:
