@@ -51,17 +51,8 @@ A customizable task planning system that generates step-by-step plans for comple
 3.  Navigate to the **API Keys** section.
 4.  Create a new API key and copy it to your `.env` file.
 
-## Project Structure
 
-```text
-task-planning-system/
-├── task_planner.py     # Core planning system with human approval workflow
-├── groq_wrapper.py     # Handles communication with Groq API
-├── main.py             # Demo application to test the system
-├── .env                # Environment variables (You create this)
-└── README.md           # This file
-
-### Usage
+## Usage
 
 Run the demo application:
 
@@ -69,7 +60,7 @@ Run the demo application:
 python main.py
 ```
 
-
+### Example Execution
 🤖 Task Planning System
 ===================
 
