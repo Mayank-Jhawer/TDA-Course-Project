@@ -61,12 +61,13 @@ task-planning-system/
 ├── .env                # Environment variables (You create this)
 └── README.md           # This file
 
-## Usage
+### Usage
 
 Run the demo application:
 
 ```bash
 python main.py
+```
 
 
 🤖 Task Planning System
